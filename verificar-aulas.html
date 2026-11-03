@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verificar aulas · Mundo Tech</title>
+  <link rel="icon" href="nucleo/marca.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="nucleo/estilos.css">
+</head>
+<body>
+  <div id="cabecalho"></div>
+  <main id="conteudo" class="relatorio">
+    <h1>Verificar aulas</h1>
+    <p>Para quem escreve aula. Esta página confere se a solução de cada etapa passa nas verificações e se o código inicial ainda não passa, para que a etapa exija algum trabalho.</p>
+    <p id="resumo" role="status">Conferindo...</p>
+    <table>
+      <thead><tr><th>Aula</th><th>Etapa</th><th>Solução passa</th><th>Início ainda não passa</th></tr></thead>
+      <tbody id="linhas"></tbody>
+    </table>
+  </main>
+
+  <script src="nucleo/base.js"></script>
+  <script src="nucleo/editor.js"></script>
+  <script src="modulos/catalogo.js"></script>
+  <script src="nucleo/verificar.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mundo Tech · Aprenda programando, mesmo sem internet</title>
+  <meta name="description" content="Plataforma aberta de cursos interativos de tecnologia. Baixe um módulo e estude no seu computador.">
+  <link rel="icon" href="nucleo/marca.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="nucleo/estilos.css">
+</head>
+<body>
+  <div id="cabecalho"></div>
+  <main id="conteudo">
+    <section class="hero">
+      <div class="largura hero-grade">
+        <div>
+          <h1>Aprenda tecnologia escrevendo código desde a primeira aula</h1>
+          <p class="hero-texto">Cursos abertos que você baixa e usa no próprio computador. A teoria vem em poucas páginas. Depois você escreve o código de um lado e vê o resultado do outro.</p>
+          <div class="hero-acoes">
+            <a class="botao botao-branco" href="#modulos">Ver os módulos</a>
+            <a class="botao botao-contorno" href="#participe">Quero colaborar</a>
+          </div>
+        </div>
+        <div class="demo" role="group" aria-label="Demonstração: edite o código e veja o resultado">
+          <div class="demo-topo"><span>Seu código (pode editar)</span><span>Resultado</span></div>
+          <div class="demo-colunas">
+            <div id="demo-editor"></div>
+            <iframe id="demo-resultado" title="Resultado da demonstração"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" aria-labelledby="titulo-como">
+      <div class="largura">
+        <h2 id="titulo-como">Como funciona</h2>
+        <p class="secao-intro">Nada para instalar além do navegador que você já tem. Depois de baixado, o módulo funciona sem internet.</p>
+        <ol class="passos">
+          <li><span class="passo-numero" aria-hidden="true">1</span><h3>Escolha e baixe</h3><p>Baixe só o módulo que você quer estudar. O arquivo é pequeno e cabe em um pendrive.</p></li>
+          <li><span class="passo-numero" aria-hidden="true">2</span><h3>Abra no computador</h3><p>Descompacte a pasta e dê dois cliques em <code>index.html</code>. Seu progresso fica salvo só nesse computador.</p></li>
+          <li><span class="passo-numero" aria-hidden="true">3</span><h3>Coloque a mão na massa</h3><p>Leia o conceito e pratique. Um guia mostra o que mudar e confere cada etapa antes de você avançar.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="secao secao-alternada" id="modulos" aria-labelledby="titulo-modulos">
+      <div class="largura">
+        <h2 id="titulo-modulos">Módulos</h2>
+        <p class="secao-intro">O catálogo cresce com a participação de quem quiser ensinar.</p>
+        <div class="grade-modulos" id="lista-modulos"></div>
+      </div>
+    </section>
+
+    <section class="secao" id="participe" aria-labelledby="titulo-participe">
+      <div class="largura participe">
+        <div>
+          <h2 id="titulo-participe">Qualquer pessoa pode adicionar material</h2>
+          <p class="secao-intro">O Mundo Tech é um repositório aberto no GitHub. Cada aula é um arquivo simples, e você não precisa ser especialista para ajudar.</p>
+          <ol>
+            <li>Copie o arquivo <code>modelos/aula-modelo.js</code> para a pasta do módulo.</li>
+            <li>Escreva a teoria, as etapas e o que deve ser conferido em cada uma.</li>
+            <li>Abra <code>verificar-aulas.html</code> para testar a aula.</li>
+            <li>Envie um pull request. O passo a passo está em <code>CONTRIBUTING.md</code>.</li>
+          </ol>
+        </div>
+        <aside class="participe-caixa">
+          <h3>Também vale ajudar assim</h3>
+          <p>Corrigir um erro de português, sugerir um exemplo melhor, testar uma aula com alguém que está começando ou traduzir um módulo.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <div id="rodape"></div>
+  <noscript><p>O Mundo Tech precisa de JavaScript ligado no navegador para funcionar.</p></noscript>
+
+  <script src="nucleo/base.js"></script>
+  <script src="nucleo/editor.js"></script>
+  <script src="modulos/catalogo.js"></script>
+  <script src="nucleo/inicio.js"></script>
+</body>
+</html>
