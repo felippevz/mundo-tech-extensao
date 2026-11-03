@@ -16,8 +16,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node scripts/empacotar-modulo.mjs --todos
+      - run: node mundo-tech/scripts/empacotar-modulo.mjs --todos
       - name: Criar a Release
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "$GITHUB_REF_NAME" dist/*.zip --generate-notes
+        run: gh release create "$GITHUB_REF_NAME" mundo-tech/dist/*.zip --generate-notes

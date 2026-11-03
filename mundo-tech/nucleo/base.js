@@ -3,9 +3,8 @@
 window.MundoTech = window.MundoTech || {};
 
 (function (MT) {
-  // Quando o repositório existir no GitHub, coloque o endereço aqui.
-  // Ex.: 'https://github.com/usuario/mundo-tech'
-  MT.config = { repositorio: '' };
+  // Endereço do repositório, usado no link do topo e no download dos módulos.
+  MT.config = { repositorio: 'https://github.com/felippevz/mundo-tech-extensao' };
 
   MT.catalogo = [];
   MT.modulos = {};
