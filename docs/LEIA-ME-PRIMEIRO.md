@@ -15,6 +15,7 @@ Esta pasta foi refeita em 03/11/2026, depois da perda do HD.
 | `05_Instrumento_de_Medicao.docx` | Roteiro de teste, formulário e ficha de observação | Pronto para usar |
 | `06_Autoavaliacao.docx` | Formulário para os 3 integrantes | Cada um responde a sua parte |
 | `07_Banner_Mundo_Tech.pptx` e `.pdf` | Banner em 80 x 120 cm, no modelo do programa Reconstruindo Raízes, eixo Conectados pela Comunidade | Pronto. Conferir campus e orientador |
+| `QRCode_Mundo_Tech.png` e `.svg` | QR code que abre o site (felippevaz.dev/mundo-tech-extensao). O PNG tem título e endereço e serve para impressão; o SVG tem só o código e pode ser aumentado sem perder qualidade | Pronto |
 | `esbocos/` | 6 esboços da plataforma, em PNG | Pronto |
 | `telas/` | 11 telas reais da plataforma, em PNG | Pronto |
 
