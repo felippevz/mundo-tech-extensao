@@ -104,9 +104,18 @@
   const areaEditor = el('div', { class: 'painel-corpo' });
   const iframe = el('iframe', { class: 'resultado', title: 'Resultado do seu código' });
 
-  const vistaPratica = el('div', { class: 'bancada' },
+  // No celular, editor e resultado dividem o mesmo espaço e a pessoa alterna entre os dois.
+  const abaCodigo = el('button', { class: 'aba', type: 'button', role: 'tab', 'aria-selected': 'true', 'aria-controls': 'painel-codigo', aoclick: function () { verNoCelular('codigo'); } }, 'Código');
+  const abaResultado = el('button', { class: 'aba', type: 'button', role: 'tab', 'aria-selected': 'false', 'aria-controls': 'painel-resultado', aoclick: function () { verNoCelular('resultado'); } }, 'Resultado');
+  const botaoPronto = el('button', { class: 'botao botao-forte botao-pronto', type: 'button', hidden: true, aoclick: avancarNoCelular }, 'Próxima etapa');
+  const trocaCelular = el('div', { class: 'troca-celular' },
+    el('div', { class: 'abas', role: 'tablist', 'aria-label': 'Mostrar o código ou o resultado' }, abaCodigo, abaResultado),
+    botaoPronto);
+
+  const vistaPratica = el('div', { class: 'bancada', 'data-ver': 'codigo' },
     el('aside', { class: 'painel guia', 'aria-label': 'Guia da etapa' }, painelGuia, painelFim),
-    el('section', { class: 'painel', 'aria-label': 'Editor de código' },
+    trocaCelular,
+    el('section', { class: 'painel painel-codigo', id: 'painel-codigo', 'aria-label': 'Editor de código' },
       el('div', { class: 'painel-topo' },
         el('h2', {}, 'Seu código'),
         el('div', { class: 'painel-acoes' },
@@ -116,7 +125,7 @@
       areaEditor,
       avisoTags,
       el('p', { class: 'atalho' }, 'Tab cria um recuo. Para sair do editor pelo teclado, aperte Esc e depois Tab.')),
-    el('section', { class: 'painel', 'aria-label': 'Resultado' },
+    el('section', { class: 'painel painel-resultado', id: 'painel-resultado', 'aria-label': 'Resultado' },
       el('div', { class: 'painel-topo' }, el('h2', {}, 'Resultado')),
       el('div', { class: 'painel-corpo painel-branco' }, iframe)));
 
@@ -174,6 +183,27 @@
       desenharTrilha();
     }
     botaoAvancar.disabled = !(tudoCerto || estado.feitas.includes(etapaAtual));
+    atualizarPronto();
+  }
+
+  // Botão de avançar que aparece junto da troca, para não precisar voltar ao guia no celular.
+  function atualizarPronto() {
+    botaoPronto.hidden = botaoAvancar.disabled || painelGuia.hidden;
+    const ultima = etapaAtual === aula.etapas.length - 1;
+    botaoPronto.textContent = (ultima ? 'Concluir' : 'Próxima') + ' ✓';
+    botaoPronto.setAttribute('aria-label', botaoAvancar.textContent);
+  }
+
+  function verNoCelular(qual) {
+    vistaPratica.dataset.ver = qual;
+    abaCodigo.setAttribute('aria-selected', String(qual === 'codigo'));
+    abaResultado.setAttribute('aria-selected', String(qual === 'resultado'));
+  }
+
+  function avancarNoCelular() {
+    verNoCelular('codigo');
+    avancar();
+    vistaPratica.querySelector('.guia').scrollIntoView({ block: 'start' });
   }
 
   function desenharTrilha() {
@@ -206,6 +236,7 @@
     solucaoCodigo.innerHTML = MT.realcar(etapa.solucao.trim());
     botaoAvancar.textContent = indice === aula.etapas.length - 1 ? 'Concluir a aula' : 'Próxima etapa';
     botaoAvancar.disabled = !estado.feitas.includes(indice);
+    atualizarPronto();
     desenharTrilha();
     const codigo = codigoDa(indice);
     estado.codigos[indice] = codigo;
@@ -229,6 +260,7 @@
   function mostrarFim() {
     painelGuia.hidden = true;
     painelFim.hidden = false;
+    atualizarPronto();
     painelFim.replaceChildren(
       el('p', { class: 'fim-selo', 'aria-hidden': 'true' }, '✓'),
       el('h2', {}, 'Aula concluída'),

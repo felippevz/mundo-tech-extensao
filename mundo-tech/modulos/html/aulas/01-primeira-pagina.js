@@ -32,7 +32,7 @@ MundoTech.registrarAula('html', {
   etapas: [
     {
       titulo: 'Coloque seu nome',
-      instrucoes: 'No editor há um título com o texto `Olá, mundo!`. Troque esse texto pelo seu nome, mantendo as tags `<h1>` e `</h1>` no lugar. Veja o resultado mudar ao lado.',
+      instrucoes: 'No editor há um título com o texto `Olá, mundo!`. Troque esse texto pelo seu nome, mantendo as tags `<h1>` e `</h1>` no lugar. Depois, veja o resultado mudar.',
       dica: 'Apague só o que está entre `<h1>` e `</h1>` e escreva seu nome ali. Exemplo: `<h1>Maria</h1>`.',
       codigo: `
 <h1>Olá, mundo!</h1>

@@ -45,7 +45,7 @@ MundoTech.registrarAula('html', {
     },
     {
       titulo: 'Descreva a imagem',
-      instrucoes: 'Adicione o atributo `alt` na imagem, com uma descrição do que aparece nela. Olhe o resultado ao lado para escrever.',
+      instrucoes: 'Adicione o atributo `alt` na imagem, com uma descrição do que aparece nela. Olhe a imagem no resultado para escrever.',
       dica: 'A tag fica assim: `<img src="recursos/planeta.svg" alt="Planeta azul com um anel amarelo">`.',
       solucao: `
 <h1>Nosso planeta</h1>
