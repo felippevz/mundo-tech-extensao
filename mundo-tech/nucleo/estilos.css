@@ -150,6 +150,8 @@ code {
 .passos li { background: var(--superficie); border: 1px solid var(--borda); border-radius: var(--raio); padding: 22px; }
 .passos h3 { font-size: 1.1rem; }
 .passos p { margin: 0; color: var(--texto-suave); }
+.passos a { overflow-wrap: anywhere; }
+.secao-nota { margin: 18px 0 0; color: var(--texto-suave); font-size: .93rem; }
 .passo-numero {
   display: inline-grid;
   place-items: center;

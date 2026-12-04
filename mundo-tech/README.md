@@ -1,6 +1,6 @@
 # Mundo Tech
 
-Plataforma aberta de cursos interativos de tecnologia. Você baixa só o módulo que quer estudar, abre no próprio computador e aprende escrevendo código: de um lado o editor, do outro o resultado, e um guia que mostra o que mudar para passar para a próxima etapa.
+Plataforma aberta de cursos interativos de tecnologia. Você estuda online, no computador ou no celular, ou baixa só o módulo que quer e usa sem internet. Em todas as aulas você aprende escrevendo código: o editor, o resultado e um guia que mostra o que mudar para passar para a próxima etapa.
 
 Feito por estudantes e aberto para qualquer pessoa que queira adicionar material.
 
