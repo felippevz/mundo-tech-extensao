@@ -11,4 +11,7 @@ Plataforma aberta de cursos interativos de tecnologia, feita por estudantes. A p
 
 ## Como abrir a plataforma
 
-Baixe o repositório, entre na pasta `mundo-tech` e dê dois cliques em `index.html`. Não precisa instalar nada.
+- **Online, no computador ou no celular:** https://felippevaz.dev/mundo-tech-extensao/
+- **Sem internet:** na página inicial do site, clique em "Baixar módulo", descompacte o `.zip` e dê dois cliques em `index.html`. Não precisa instalar nada.
+
+O site é publicado sozinho pelo GitHub Actions sempre que algo muda na pasta `mundo-tech`.

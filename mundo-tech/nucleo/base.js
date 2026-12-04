@@ -3,8 +3,11 @@
 window.MundoTech = window.MundoTech || {};
 
 (function (MT) {
-  // Endereço do repositório, usado no link do topo e no download dos módulos.
-  MT.config = { repositorio: 'https://github.com/felippevz/mundo-tech-extensao' };
+  // Endereço do repositório (link do topo) e do site no GitHub Pages, de onde sai o .zip de cada módulo.
+  MT.config = {
+    repositorio: 'https://github.com/felippevz/mundo-tech-extensao',
+    site: 'https://felippevaz.dev/mundo-tech-extensao/',
+  };
 
   MT.catalogo = [];
   MT.modulos = {};
@@ -48,9 +51,9 @@ window.MundoTech = window.MundoTech || {};
 
   MT.linkDownload = function (id) {
     const arquivo = 'mundo-tech-' + id + '.zip';
-    return MT.config.repositorio
-      ? MT.config.repositorio + '/releases/latest/download/' + arquivo
-      : 'dist/' + arquivo;
+    // No site, o .zip está ao lado das páginas. Na cópia baixada (file://), o link aponta para o site.
+    if (/^https?:$/.test(location.protocol)) return 'baixar/' + arquivo;
+    return MT.config.site ? MT.config.site + 'baixar/' + arquivo : 'dist/' + arquivo;
   };
 
   MT.escapar = function (texto) {

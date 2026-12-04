@@ -14,7 +14,7 @@ Esta pasta foi refeita em 03/11/2026, depois da perda do HD.
 | `04_Registro_de_Contatos.docx` | Registro dos contatos com o SESI, rascunho de e-mail e modelo de ata | Falta a data e o contato do e-mail enviado |
 | `05_Instrumento_de_Medicao.docx` | Roteiro de teste, formulário e ficha de observação | Pronto para usar |
 | `06_Autoavaliacao.docx` | Formulário para os 3 integrantes | Cada um responde a sua parte |
-| `07_Banner_Mundo_Tech.pptx` | Banner em 90 x 120 cm | Primeira versão. Falta o QR Code |
+| `07_Banner_Mundo_Tech.pptx` e `.pdf` | Banner em 80 x 120 cm, no modelo do programa Reconstruindo Raízes, eixo Conectados pela Comunidade | Pronto. Conferir campus e orientador |
 | `esbocos/` | 6 esboços da plataforma, em PNG | Pronto |
 | `telas/` | 11 telas reais da plataforma, em PNG | Pronto |
 
@@ -41,10 +41,13 @@ Tudo isso aparece marcado em amarelo nos documentos. Busque por "A PREENCHER", "
 
 ## Repositório no GitHub
 
-As pastas `mundo-tech` e `docs` estão em https://github.com/felippevz/mundo-tech-extensao. Como enviar mudanças e publicar o `.zip` do módulo está na seção 9 do arquivo `03_Documentacao_do_Projeto.docx`.
+As pastas `mundo-tech` e `docs` estão em https://github.com/felippevz/mundo-tech-extensao. Como enviar mudanças está na seção 9 do arquivo `03_Documentacao_do_Projeto.docx`.
+
+A plataforma também fica online, no computador ou no celular, em https://felippevaz.dev/mundo-tech-extensao/. O site é atualizado sozinho a cada envio que mexa na pasta `mundo-tech`, e o botão "Baixar módulo" pega o `.zip` direto do site.
 
 ## Sobre o nome da instituição
 
 - **Plataforma e repositório:** sem nome ou logo do SENAI, com o aviso de que é um projeto independente feito por estudantes.
-- **Slides e banner:** azul SENAI, como o site, e "UniSENAI" aparece só em texto, como a faculdade onde o grupo estuda.
+- **Slides:** azul SENAI, como o site, e "UniSENAI" aparece só em texto, como a faculdade onde o grupo estuda.
+- **Banner:** segue o modelo obrigatório do programa Reconstruindo Raízes, com as cores e o cabeçalho do professor.
 - **Documentos do professor:** mantêm o cabeçalho original do modelo.

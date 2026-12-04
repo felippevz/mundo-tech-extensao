@@ -16,7 +16,11 @@ Muita gente quer aprender tecnologia, mas esbarra em internet ruim, computador s
 
 ## Como estudar
 
-1. Baixe o `.zip` do módulo na página de [Releases](https://github.com/felippevz/mundo-tech-extensao/releases).
+Online, no computador ou no celular: abra https://felippevaz.dev/mundo-tech-extensao/ e escolha um módulo.
+
+Sem internet:
+
+1. No site, clique em **Baixar módulo** no módulo que quer estudar.
 2. Descompacte a pasta.
 3. Dê dois cliques em `index.html`.
 
@@ -55,7 +59,7 @@ Gerar o pacote de um módulo (precisa de Node.js 18 ou mais novo):
 node scripts/empacotar-modulo.mjs html
 ```
 
-O arquivo sai em `dist/mundo-tech-html.zip`. Ao criar uma tag `v*`, o GitHub Actions gera os pacotes e publica tudo em uma Release.
+O arquivo sai em `dist/mundo-tech-html.zip`. Não é preciso fazer isso para publicar: a cada envio para a `main` que mexa nesta pasta, o GitHub Actions gera os pacotes e publica o site no GitHub Pages, com os `.zip` na pasta `baixar/`. Ao criar uma tag `v*`, os pacotes também vão para uma Release.
 
 ## Licença
 
